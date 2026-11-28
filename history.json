@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T04:18:20.306219+00:00",
+  "updated": "2026-11-28T13:14:40.208935+00:00",
   "events": [
     {
       "timestamp": "2026-10-04T11:04:00.395986+00:00",
@@ -8728,6 +8728,30 @@
       "region": "Hawaii",
       "store": "Ala Moana",
       "status": "available"
+    },
+    {
+      "timestamp": "2026-11-28T13:14:40.208935+00:00",
+      "partNumber": "MJQ94LL/A",
+      "productName": "iPhone 18 Pro 512GB Burgundy",
+      "region": "Oregon",
+      "store": "Washington Square",
+      "status": "available"
+    },
+    {
+      "timestamp": "2026-11-28T13:14:40.208935+00:00",
+      "partNumber": "MJW74LL/A",
+      "productName": "iPhone 18 Pro Max 256GB Glacier",
+      "region": "Oregon",
+      "store": "Washington Square",
+      "status": "available"
+    },
+    {
+      "timestamp": "2026-11-28T13:14:40.208935+00:00",
+      "partNumber": "MJQD4LL/A",
+      "productName": "iPhone 18 Pro 1TB Silver",
+      "region": "Hawaii",
+      "store": "Ala Moana",
+      "status": "unavailable"
     }
   ]
 }
