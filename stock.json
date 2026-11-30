@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 16:06:16 PT",
+  "updated": "2026-11-30 00:00:18 PT",
   "products": [
     {
       "partNumber": "MJQ34LL/A",
@@ -351,7 +351,7 @@
           "stores": [
             {
               "name": "Ala Moana",
-              "available": true
+              "available": false
             },
             {
               "name": "Kahala",
@@ -427,7 +427,7 @@
             },
             {
               "name": "Kahala",
-              "available": true
+              "available": false
             }
           ]
         }
