@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:21:57.784737+00:00",
+  "updated": "2026-12-08T07:45:58.771125+00:00",
   "events": [
     {
       "timestamp": "2026-10-04T11:04:00.395986+00:00",
@@ -9568,6 +9568,38 @@
       "region": "Hawaii",
       "store": "Ala Moana",
       "status": "unavailable"
+    },
+    {
+      "timestamp": "2026-12-08T07:45:58.771125+00:00",
+      "partNumber": "MJQ84LL/A",
+      "productName": "iPhone 18 Pro 512GB Silver",
+      "region": "Hawaii",
+      "store": "Ala Moana",
+      "status": "available"
+    },
+    {
+      "timestamp": "2026-12-08T07:45:58.771125+00:00",
+      "partNumber": "MJQD4LL/A",
+      "productName": "iPhone 18 Pro 1TB Silver",
+      "region": "Hawaii",
+      "store": "Ala Moana",
+      "status": "available"
+    },
+    {
+      "timestamp": "2026-12-08T07:45:58.771125+00:00",
+      "partNumber": "MJQD4LL/A",
+      "productName": "iPhone 18 Pro 1TB Silver",
+      "region": "Hawaii",
+      "store": "Kahala",
+      "status": "unavailable"
+    },
+    {
+      "timestamp": "2026-12-08T07:45:58.771125+00:00",
+      "partNumber": "MJQF4LL/A",
+      "productName": "iPhone 18 Pro 1TB Glacier",
+      "region": "Hawaii",
+      "store": "Ala Moana",
+      "status": "available"
     }
   ]
 }
