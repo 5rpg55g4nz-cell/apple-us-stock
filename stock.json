@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 15:25:28 PT",
+  "updated": "2026-12-16 19:23:07 PT",
   "products": [
     {
       "partNumber": "MJQ34LL/A",
@@ -162,7 +162,7 @@
             },
             {
               "name": "Bridgeport Village",
-              "available": false
+              "available": true
             }
           ]
         },
@@ -450,7 +450,7 @@
             },
             {
               "name": "Bridgeport Village",
-              "available": true
+              "available": false
             }
           ]
         },

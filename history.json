@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:25:28.182051+00:00",
+  "updated": "2026-12-17T03:23:07.123755+00:00",
   "events": [
     {
       "timestamp": "2026-10-04T11:04:00.395986+00:00",
@@ -10085,6 +10085,22 @@
       "timestamp": "2026-12-16T06:10:45.431235+00:00",
       "partNumber": "MJQK4LL/A",
       "productName": "iPhone 18 Pro 2TB Glacier",
+      "region": "Oregon",
+      "store": "Bridgeport Village",
+      "status": "unavailable"
+    },
+    {
+      "timestamp": "2026-12-17T03:23:07.123755+00:00",
+      "partNumber": "MJQ74LL/A",
+      "productName": "iPhone 18 Pro 512GB Black",
+      "region": "Oregon",
+      "store": "Bridgeport Village",
+      "status": "available"
+    },
+    {
+      "timestamp": "2026-12-17T03:23:07.123755+00:00",
+      "partNumber": "MJQG4LL/A",
+      "productName": "iPhone 18 Pro 2TB Black",
       "region": "Oregon",
       "store": "Bridgeport Village",
       "status": "unavailable"
