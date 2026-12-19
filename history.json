@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:39:06.318233+00:00",
+  "updated": "2026-12-19T02:38:28.439064+00:00",
   "events": [
     {
       "timestamp": "2026-10-04T11:04:00.395986+00:00",
@@ -10175,6 +10175,22 @@
       "productName": "iPhone 18 Pro 1TB Glacier",
       "region": "Hawaii",
       "store": "Kahala",
+      "status": "available"
+    },
+    {
+      "timestamp": "2026-12-19T02:38:28.439064+00:00",
+      "partNumber": "MJQH4LL/A",
+      "productName": "iPhone 18 Pro 2TB Silver",
+      "region": "Oregon",
+      "store": "Washington Square",
+      "status": "available"
+    },
+    {
+      "timestamp": "2026-12-19T02:38:28.439064+00:00",
+      "partNumber": "MJW64LL/A",
+      "productName": "iPhone 18 Pro Max 256GB Burgundy",
+      "region": "Oregon",
+      "store": "Washington Square",
       "status": "available"
     }
   ]

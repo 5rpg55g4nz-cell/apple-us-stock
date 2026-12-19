@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 15:39:06 PT",
+  "updated": "2026-12-18 18:38:28 PT",
   "products": [
     {
       "partNumber": "MJQ34LL/A",
@@ -482,7 +482,7 @@
             },
             {
               "name": "Washington Square",
-              "available": false
+              "available": true
             },
             {
               "name": "Bridgeport Village",
@@ -662,7 +662,7 @@
             },
             {
               "name": "Washington Square",
-              "available": false
+              "available": true
             },
             {
               "name": "Bridgeport Village",
