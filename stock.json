@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 09:17:15 PT",
+  "updated": "2026-12-21 15:38:21 PT",
   "products": [
     {
       "partNumber": "MJQ34LL/A",
@@ -427,7 +427,7 @@
             },
             {
               "name": "Kahala",
-              "available": false
+              "available": true
             }
           ]
         }
@@ -662,11 +662,11 @@
             },
             {
               "name": "Washington Square",
-              "available": true
+              "available": false
             },
             {
               "name": "Bridgeport Village",
-              "available": true
+              "available": false
             }
           ]
         },
