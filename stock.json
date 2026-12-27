@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 16:03:27 PT",
+  "updated": "2026-12-26 21:29:25 PT",
   "products": [
     {
       "partNumber": "MJQ34LL/A",
@@ -319,7 +319,7 @@
             },
             {
               "name": "Kahala",
-              "available": true
+              "available": false
             }
           ]
         }
