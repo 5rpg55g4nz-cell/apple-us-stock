@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T21:36:17.474842+00:00",
+  "updated": "2026-12-28T01:39:09.712118+00:00",
   "events": [
     {
       "timestamp": "2026-10-04T11:04:00.395986+00:00",
@@ -10359,6 +10359,22 @@
       "productName": "iPhone 18 Pro 1TB Black",
       "region": "Hawaii",
       "store": "Kahala",
+      "status": "unavailable"
+    },
+    {
+      "timestamp": "2026-12-28T01:39:09.712118+00:00",
+      "partNumber": "MJQF4LL/A",
+      "productName": "iPhone 18 Pro 1TB Glacier",
+      "region": "Oregon",
+      "store": "Bridgeport Village",
+      "status": "unavailable"
+    },
+    {
+      "timestamp": "2026-12-28T01:39:09.712118+00:00",
+      "partNumber": "MJQC4LL/A",
+      "productName": "iPhone 18 Pro 1TB Black",
+      "region": "Hawaii",
+      "store": "Ala Moana",
       "status": "unavailable"
     }
   ]
