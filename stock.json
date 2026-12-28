@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 00:51:02 PT",
+  "updated": "2026-12-28 11:29:07 PT",
   "products": [
     {
       "partNumber": "MJQ34LL/A",
@@ -658,7 +658,7 @@
           "stores": [
             {
               "name": "Pioneer Place",
-              "available": true
+              "available": false
             },
             {
               "name": "Washington Square",
