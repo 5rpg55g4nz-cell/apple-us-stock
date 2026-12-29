@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:56:37.814261+00:00",
+  "updated": "2026-12-29T17:40:59.598025+00:00",
   "events": [
     {
       "timestamp": "2026-10-04T11:04:00.395986+00:00",
@@ -10440,6 +10440,14 @@
       "region": "Hawaii",
       "store": "Kahala",
       "status": "unavailable"
+    },
+    {
+      "timestamp": "2026-12-29T17:40:59.598025+00:00",
+      "partNumber": "MJW64LL/A",
+      "productName": "iPhone 18 Pro Max 256GB Burgundy",
+      "region": "Oregon",
+      "store": "Pioneer Place",
+      "status": "available"
     }
   ]
 }
