@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 18:33:27 PT",
+  "updated": "2026-12-29 01:56:37 PT",
   "products": [
     {
       "partNumber": "MJQ34LL/A",
@@ -391,7 +391,7 @@
             },
             {
               "name": "Kahala",
-              "available": true
+              "available": false
             }
           ]
         }
@@ -442,7 +442,7 @@
           "stores": [
             {
               "name": "Pioneer Place",
-              "available": true
+              "available": false
             },
             {
               "name": "Washington Square",
@@ -662,7 +662,7 @@
             },
             {
               "name": "Washington Square",
-              "available": false
+              "available": true
             },
             {
               "name": "Bridgeport Village",
