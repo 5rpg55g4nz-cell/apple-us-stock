@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 11:29:07 PT",
+  "updated": "2026-12-28 18:33:27 PT",
   "products": [
     {
       "partNumber": "MJQ34LL/A",
@@ -306,7 +306,7 @@
             },
             {
               "name": "Bridgeport Village",
-              "available": false
+              "available": true
             }
           ]
         },
@@ -423,7 +423,7 @@
           "stores": [
             {
               "name": "Ala Moana",
-              "available": true
+              "available": false
             },
             {
               "name": "Kahala",
@@ -662,11 +662,11 @@
             },
             {
               "name": "Washington Square",
-              "available": true
+              "available": false
             },
             {
               "name": "Bridgeport Village",
-              "available": true
+              "available": false
             }
           ]
         },
